@@ -15,6 +15,7 @@ The project follows three main stages:
 3. **Data Analytics:** Perform exploratory analysis, investigate business patterns, and create reusable customer and product reports.
 
 ## Architecture
+![SQL Server Data Warehouse Architecture](docs/images/architecture.png)
 
 The data warehouse follows the **Medallion Architecture**, with three layers that progressively improve data quality and usability.
 
