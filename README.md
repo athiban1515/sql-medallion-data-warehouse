@@ -234,18 +234,8 @@ sql-medallion-data-warehouse/
 
 ### Execution Steps
 
-1. Clone or download this repository.
-2. Open SQL Server Management Studio and connect to your SQL Server instance.
-3. Execute the database and schema setup scripts from `02_dwh_scripts`.
-4. Execute the Bronze layer scripts to create the raw tables and loading procedure.
-5. Configure the source file paths in the Bronze loading procedure to match your local dataset location.
-6. Execute the Bronze loading procedure to ingest the CRM and ERP CSV files.
-7. Execute the Silver layer scripts and loading procedure to clean and transform the data.
-8. Execute the Gold layer scripts to create the dimension and fact views.
-9. Run the SQL scripts in `03_eda` to explore the Gold layer.
-10. Run the scripts in `04_advanced_analytics` to perform advanced analysis and generate reporting views.
-
-*Note: The source file paths used by `BULK INSERT` must be updated to match your local environment. SQL Server must also have access to those files.*
+For setup instructions and the complete SQL execution sequence, see
+PROJECT_EXECUTION_GUIDE.md
 
 ## Project Learnings
 
