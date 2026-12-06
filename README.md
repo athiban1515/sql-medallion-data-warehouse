@@ -234,8 +234,7 @@ sql-medallion-data-warehouse/
 
 ### Execution Steps
 
-For setup instructions and the complete SQL execution sequence, see
-PROJECT_EXECUTION_GUIDE.md
+For setup instructions and the complete SQL execution sequence, see the [Project Execution Guide](PROJECT_EXECUTION_GUIDE.md).
 
 ## Project Learnings
 
